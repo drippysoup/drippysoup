@@ -1,4 +1,4 @@
- ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎   ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎   ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎   ‎ ‎ ‎ ‎ ‎ ‎![](https://file.garden/asAH7JJAzcXiCdLM/8KCMWR.gif)
+ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎   ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎   ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎   ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎<img src= "https://file.garden/asAH7JJAzcXiCdLM/8KCMWR.gif" width=130 height=130‎>
   ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎   ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎ ‎   ‎ ‎ ‎ ‎ ‎ ‎ ‎  ‎ ‎ ‎   ‎ ‎ ‎ ‎ ‎  ‎   ‎ ‎ ‎ ‎ ‎  ‎  ‎   ‎ ‎ ‎ ‎ ‎ ‎  ‎   ‎ ‎ ‎ ‎ ‎<sub>me and [@void](https://github.com/guitar-butcher) mog battle</sub>
 
-i hate you file garden why isnt the gif loading
+
