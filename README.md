@@ -4,7 +4,7 @@
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>I mog [@void](https://github.com/guitar-butcher) lol</sub>
 
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>[fm](https://www.last.fm/user/dollgashes)</sub>ㅤㅤㅤ<sub>[strawpage](https://virologist.straw.page/)</sub>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>[fm](https://www.last.fm/user/dollgashes)</sub>ㅤㅤㅤ<sub>[strawpage](https://virologist.straw.page/)</sub>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 <p align="center">
    <a href="https://github.com/kittinan/spotify-github-profile">
