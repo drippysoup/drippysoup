@@ -1,10 +1,10 @@
-‎ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img src= "https://file.garden/asAH7JJAzcXiCdLM/513ab4a0-95a7-46bd-adeb-92a8abbfe7df.gif" width=230 height=130‎>
+‎ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img src= "https://files.catbox.moe/fxxhd0.jpeg" width=230 height=230‎>
 
 ㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>me and [@void](https://github.com/guitar-butcher) mog battle</sub>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>I mog [@void](https://github.com/guitar-butcher) lol</sub>
 
 
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>[fm](https://www.last.fm/user/dollgashes)</sub>ㅤㅤㅤ<sub>[strawpage](https://virologist.straw.page/)</sub>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>[fm](https://www.last.fm/user/dollgashes)</sub>ㅤㅤㅤ<sub>[strawpage](https://virologist.straw.page/)</sub>
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ
 <p align="center">
    <a href="https://github.com/kittinan/spotify-github-profile">
