@@ -1,7 +1,7 @@
 ‎ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<img src= "https://files.catbox.moe/fxxhd0.jpeg" width=200 height=200‎>
 
 ㅤㅤㅤㅤㅤ
-ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>I mog [@void](https://github.com/guitar-butcher) lol</sub>
+ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>I mog u all [@guitar-butcher](https://github.com/guitar-butcher) [@luhkliet](https://github.com/luhkliet) [@mortisfication](https://github.com/mortisfication) lol</sub>
 
 
 ㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤㅤ<sub>[fm](https://www.last.fm/user/dollgashes)</sub>ㅤㅤㅤ<sub>[strawpage](https://golgotha.straw.page/)</sub>
